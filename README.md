@@ -162,7 +162,7 @@ Use Send Beta Feedback in TestFlight, or email us. Include the app version and b
 
 ## Privacy policy
 
-Effective 1 November 2026. Last updated 22 November 2026.
+Effective 1 November 2026. Last updated 26 December 2026.
 
 Brew Log is published by Pocketful Studio. This policy covers the current mobile app and this support page.
 
@@ -202,9 +202,11 @@ After a label is read, the bean form can offer “Check on” the roaster’s we
 
 <a id="notifications"></a>
 
-### Caffeine nudge notifications
+### Caffeine nudge and rating reminder
 
 The caffeine nudge is off until you turn it on. When it is on, Brew Log asks your phone for notification permission and schedules the reminders on your device, choosing the time and wording from your own journal. No push server is involved and nothing about your brewing habits leaves your phone. Turn it off in Settings or in your phone’s notification settings.
+
+The rating reminder is also off until you turn it on. It asks you to rate a new coffee after your first cup, at a time you choose. It is scheduled on your phone in the same way, and nothing is sent to us.
 
 <a id="pro-and-purchases"></a>
 
@@ -217,6 +219,8 @@ Brew Log Pro is an optional subscription sold through Apple’s App Store. Apple
 ### Sharing and platform services
 
 Sharing a card, recipe link or recipe file is an action you choose. The selected recipient or app receives that content, and its own privacy practices apply. Recipe sharing can include coffee names, coffee details, gear names and brewing parameters. Review the content before sharing. Brew Log does not automatically publish your journal. When you take a screenshot of a brew, Brew Log may offer its share card instead; it only notices that a screenshot happened and does not read or keep it. The Last brew widget on your Home Screen shows your latest brew and its photo; Brew Log hands it a copy on your device.
+
+A taste card holds the name you give it, your taste answers and a summary of your ratings (such as origins, roasts and flavour notes you enjoy), worked out on your phone. You see all of it first and can leave parts out. It travels only in the QR code or link you share, to the person you share it with, and never through a Pocketful Studio server. A card someone shares with you is kept on your phone, and you can delete it there.
 
 Your operating system, app store, Google Play services and any device or photo backup services you enable may process information under their own policies. Local app data and saved photos may also be included in your device’s own backups according to your settings. Apart from the iCloud backup described above, Brew Log has no sync or server of its own.
 
