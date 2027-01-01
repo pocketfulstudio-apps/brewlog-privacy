@@ -84,3 +84,8 @@ footer img { height: 34px; width: auto; display: block; margin: 0 auto 8px; }
 .compare td:last-child { background: color-mix(in srgb, var(--sun) 12%, transparent); }
 .compare td.yes { color: var(--terracotta); font-weight: 700; }
 @media (max-width: 560px) { .compare { font-size: 14px; } .compare th, .compare td { padding: 8px 6px; } }
+/* The App Store button (home, support) */
+.get { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px; margin: 20px 0; }
+.button { background: var(--green); color: #f8f4e8; text-decoration: none; font-weight: 600; padding: 13px 22px; border-radius: 12px; border: 1px solid var(--terracotta); }
+.button:hover { text-decoration: underline; text-decoration-color: var(--sun); }
+.get span { color: var(--muted); font-size: 15px; }

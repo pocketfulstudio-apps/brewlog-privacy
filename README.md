@@ -10,9 +10,11 @@ Check your next bag against the coffees you already love. Photograph a coffee ba
 
 The percentage is a taste-match score, not a probability or a prediction accuracy claim. Your history and preferences shape the result.
 
+**[Download Brew Log on the App Store](https://apps.apple.com/au/app/brew-log-by-pocketful-studio/id6829556631)** (free, for iPhone with iOS 16.4 or later)
+
 [See the matching example on the Brew Log website](https://pocketfulstudio-apps.github.io/brewlog-privacy/).
 
-Hello, we’re Pocketful Studio. We make small apps for everyday rituals. Brew Log helps turn the coffees you have enjoyed into useful context for the next bag you are considering. The journal keeps the ratings, recipes and tasting notes that make those recommendations personal. It’s currently in TestFlight, and your feedback helps us shape what comes next.
+Hello, we’re Pocketful Studio. We make small apps for everyday rituals. Brew Log helps turn the coffees you have enjoyed into useful context for the next bag you are considering. The journal keeps the ratings, recipes and tasting notes that make those recommendations personal. Your feedback helps us shape what comes next.
 
 ### Make yourself at home
 
@@ -114,7 +116,7 @@ No account is required. The core journal and on-device recommendations work offl
 <details>
 <summary><strong>Are my coffees and photos uploaded?</strong></summary>
 
-Never to Pocketful Studio. On iPhone, Brew Log backs your journal and its photos up to your own iCloud, which only you can open; we run no server that receives them. Label reading, photo cutouts and brewing recommendations are processed on your device. Sharing is your choice. Apple handles TestFlight diagnostics separately; see the privacy policy for the details.
+Never to Pocketful Studio. On iPhone, Brew Log backs your journal and its photos up to your own iCloud, which only you can open; we run no server that receives them. Label reading, photo cutouts and brewing recommendations are processed on your device. Sharing is your choice. Apple handles crash and usage diagnostics separately; see the privacy policy for the details.
 
 </details>
 
@@ -140,29 +142,36 @@ Delete individual records using the app’s controls. To remove all local app da
 </details>
 
 <details>
-<summary><strong>Is Brew Log available to everyone yet?</strong></summary>
+<summary><strong>Where can I download Brew Log?</strong></summary>
 
-Brew Log is currently being tested through TestFlight, and anyone with an iPhone can join through the public beta link: https://testflight.apple.com/join/jrJ8ywm3. Install Apple’s TestFlight app first, then open the link. Features may change between builds. The App Store release will follow the beta.
+Get it here: https://apps.apple.com/au/app/brew-log-by-pocketful-studio/id6829556631. It is free to download, for iPhone with iOS 16.4 or later.
 
 </details>
 
 <details>
 <summary><strong>Is Brew Log free? Is there a subscription?</strong></summary>
 
-Brew Log is free to download, and the free version is a complete coffee journal: log brews, read bean labels, share brew cards and see the current week in the coffee calendar. Brew Log Pro is an optional monthly subscription. It adds unlimited active beans, unlimited “Will I like it?” checks (the free version includes 3 a day), smart suggestions, your full brew history and the whole coffee calendar with month and year cards. In Australia, Pro costs A$4.99 a month for the first 3 months, then A$9.99 a month. Other countries see their local price in the app before buying. Pro renews each month until you cancel, which you can do at any time in your Apple ID subscription settings. During the TestFlight beta, purchases use Apple’s test system and you are not charged.
+Brew Log is free to download, and the free version is a complete coffee journal: log brews, read bean labels, share brew cards and see the current week in the coffee calendar. Brew Log Pro is an optional monthly subscription. It adds unlimited active beans, unlimited “Will I like it?” checks (the free version includes 3 a day), smart suggestions, your full brew history and the whole coffee calendar with month and year cards. In Australia, Pro costs A$4.99 a month for the first 3 months, then A$9.99 a month. Other countries see their local price in the app before buying. Pro renews each month until you cancel, which you can do at any time in your Apple ID subscription settings.
 
 </details>
 
 <details>
 <summary><strong>How do I report a bug or suggest something?</strong></summary>
 
-Use Send Beta Feedback in TestFlight, or email us. Include the app version and build, your phone model, operating system, what you expected and what happened. A screenshot helps, but hide anything personal first. Please do not post private journal details in a public GitHub issue.
+Email us at pocketfulstudio.apps@gmail.com. Include the app version and build, your phone model, operating system, what you expected and what happened. A screenshot helps, but hide anything personal first. Please do not post private journal details in a public GitHub issue.
+
+</details>
+
+<details>
+<summary><strong>I’m a tester. Where is the TestFlight version?</strong></summary>
+
+Testers can try new versions early through TestFlight: https://testflight.apple.com/join/jrJ8ywm3. Install Apple’s TestFlight app first, then open the link. Features may change between builds, and purchases in a TestFlight build use Apple’s test system, so you are not charged. To tell us how it went, use Send Beta Feedback in TestFlight. Everyone else should get Brew Log from the App Store.
 
 </details>
 
 ## Privacy policy
 
-Effective 1 November 2026. Last updated 26 December 2026.
+Effective 1 November 2026. Last updated 1 January 2027.
 
 Brew Log is published by Pocketful Studio. This policy covers the current mobile app and this support page.
 
@@ -172,7 +181,7 @@ Brew Log is published by Pocketful Studio. This policy covers the current mobile
 
 Brew Log is a personal coffee journal published by Pocketful Studio. No account is required. Beans, batches, equipment, brew parameters, ratings, tasting notes, preferences and photos are stored on your device. On iPhone they are also backed up to your own iCloud (see the next section). Pocketful Studio does not run a server that receives your journal, and we cannot open it.
 
-We do not sell your journal data, use advertising trackers, or include third-party app analytics or crash-reporting SDKs. Apple’s TestFlight services are separate and are described below.
+We do not sell your journal data, use advertising trackers, or include third-party app analytics or crash-reporting SDKs. Apple’s own crash and usage reports are separate and are described below.
 
 <a id="icloud-backup"></a>
 
@@ -226,9 +235,11 @@ Your operating system, app store, Google Play services and any device or photo b
 
 <a id="testflight-and-diagnostics"></a>
 
-### TestFlight and diagnostics
+### Diagnostics and TestFlight
 
-While Brew Log is in TestFlight, Apple automatically collects beta usage and crash information and shares it with us. This can include build, device and operating-system details, sessions and crashes. Email invitations can reveal your name and email; if you join only through a public link, Apple does not show us your name or email through that invitation.
+If you have the App Store version, Apple shares crash and usage information about Brew Log with us only if you have agreed to share it with app developers, in your iPhone’s Settings › Privacy & Security › Analytics & Improvements. It does not identify you to us.
+
+If you choose to test early versions through TestFlight, Apple automatically collects beta usage and crash information and shares it with us. This can include build, device and operating-system details, sessions and crashes. Email invitations can reveal your name and email; if you join only through a public link, Apple does not show us your name or email through that invitation.
 
 Feedback you choose to submit can include comments, screenshots and additional diagnostics. We use these to run the beta, troubleshoot problems and improve Brew Log. Apple controls the retention of its TestFlight records; we do not retain separate copies longer than needed for those purposes. See [Apple’s TestFlight & Privacy notice](https://www.apple.com/legal/privacy/data/en/test-flight/). Contact us about information you have sent us; requests concerning Apple-held information may also need to go to Apple.
 
@@ -274,7 +285,7 @@ This website and its repository are hosted by GitHub. They contain no analytics 
 
 ## Say hello
 
-Need help, have a suggestion, or want to ask about the beta? Email [pocketfulstudio.apps@gmail.com](mailto:pocketfulstudio.apps@gmail.com). Include your app version, phone model and what happened. Please keep private journal entries and photos out of public issues.
+Need help, have a suggestion, or just want to talk coffee? Email [pocketfulstudio.apps@gmail.com](mailto:pocketfulstudio.apps@gmail.com). Include your app version, phone model and what happened. Please keep private journal entries and photos out of public issues.
 
 Also from Pocketful Studio: [OneTake](https://pocketfulstudio-apps.github.io/onetake/).
 
